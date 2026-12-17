@@ -2,7 +2,7 @@
 
 **Baseline spec**: [`spec.md`](spec.md)  
 **Package**: `nowo-tech/otp-input-bundle`  
-**Last audited**: 2026-11-16
+**Last audited**: 2026-12-17 (v1.10.2)
 
 This file proves that **every source artifact** under `src/` is referenced by the baseline specification. Co-located Vitest files enforce frontend contracts; PHPUnit covers PHP under `tests/`. FrankenPHP sticky-kernel guarantee: [`docs/FRANKENPHP-WORKER-AUDIT.md`](../../docs/FRANKENPHP-WORKER-AUDIT.md) (REQ-FP-001).
 
@@ -35,6 +35,8 @@ This file proves that **every source artifact** under `src/` is referenced by th
 | `nowo-otp-input-element.test.ts` | Custom element tests | FR-UI-003 |
 | `otp-input-fallback.test.ts` | No-JS fallback upgrade tests | FR-UI-004 |
 | `otp-input-lib-branches.test.ts` | Library branch tests | FR-UI-001, FR-UI-004 |
+| `logger-quiet.test.ts` | Quiet-mode logger tests (1.10.0) | FR-UI-002 |
+| `logger-once.test.ts` | Once-per-name logger banner tests (1.10.1, REQ-ASSETS-005) | FR-UI-002 |
 
 ## Legacy JavaScript (`src/Resources/public/`)
 
@@ -82,11 +84,11 @@ This file proves that **every source artifact** under `src/` is referenced by th
 | --- | ---: | ---: |
 | PHP classes | 6 | 6 |
 | TypeScript production | 4 | 4 |
-| Vitest co-located | 5 | 5 |
+| Vitest co-located | 7 | 7 |
 | Legacy JavaScript | 1 | 1 |
 | Symfony config | 1 | 1 |
 | Twig form themes | 11 | 11 |
 | Translations | 7 | 7 |
-| **Total production sources** | **35** | **35** |
+| **Total production sources** | **37** | **37** |
 
-Audit command (production count): `git ls-files src | wc -l` → **35** (2026-11-16, 1.9.0; co-located Vitest files are counted in their own category).
+Audit command (production count): `git ls-files src | wc -l` → **37** (2026-12-17, 1.10.2; co-located Vitest files are counted in their own category).

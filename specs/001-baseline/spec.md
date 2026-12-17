@@ -134,7 +134,7 @@ A user whose browser blocks or fails to load JavaScript still sees a single text
 
 ## Success Criteria
 
-- **SC-001**: **35/35** files under `src/` mapped in [`code-inventory.md`](code-inventory.md) (audited 2026-11-16; `git ls-files src | wc -l`).
+- **SC-001**: **37/37** files under `src/` mapped in [`code-inventory.md`](code-inventory.md) (audited 2026-12-17; `git ls-files src | wc -l`).
 - **SC-002**: Config keys match `Configuration.php` and `docs/CONFIGURATION.md`.
 - **SC-003**: PHPUnit + PHPStan + Vitest pass (`composer qa`, `make test-ts`).
 - **SC-004**: Pasted codes fill all boxes and produce correct hidden value in browser tests.
